@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mini Project: Accessible Student Admission Page</title>
+</head>
+<body>
+  <a href="#main">Skip to main content</a>
+  <header>
+    <h1>ABC College Admission 2026</h1>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <section>
+      <h2>Courses and Fees</h2>
+      <table border="1">
+        <caption>Available Courses</caption>
+        <tr>
+          <th scope="col">Course</th>
+          <th scope="col">Seats</th>
+          <th scope="col">Fees</th>
+        </tr>
+        <tr>
+          <th scope="row">B.Tech CSE</th>
+          <td>120</td>
+          <td>&#8377;90,000</td>
+        </tr>
+        <tr>
+          <th scope="row">BCA</th>
+          <td>60</td>
+          <td>&#8377;45,000</td>
+        </tr>
+      </table>
+    </section>
+
+    <!-- Only the course is passed to the next page in this practice form. -->
+    <form action="18-complete.html" method="get">
+      <fieldset>
+        <legend>Application Form</legend>
+        <p>
+          <label for="name">Name:</label><br>
+          <input type="text" id="name" required>
+        </p>
+        <p>
+          <label for="email">Email:</label><br>
+          <input type="email" id="email" required>
+        </p>
+        <p>
+          <label for="course">Course:</label><br>
+          <select id="course" name="course">
+            <option>B.Tech CSE</option>
+            <option>BCA</option>
+          </select>
+        </p>
+        <p>
+          <label for="statement">Statement:</label><br>
+          <textarea id="statement" rows="3" cols="28" required></textarea>
+        </p>
+        <button type="submit">Apply</button>
+      </fieldset>
+    </form>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 ABC College</p>
+  </footer>
+</body>
+</html>

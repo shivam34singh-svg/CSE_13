@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nested and Responsive Tables</title>
+</head>
+<body>
+  <table border="1" cellpadding="6">
+    <caption>Lab Schedule</caption>
+    <tr>
+      <th scope="col">Day</th>
+      <th scope="col">Lab Batches</th>
+      <th scope="col">Faculty</th>
+      <th scope="col">Room</th>
+      <th scope="col">Time</th>
+    </tr>
+    <tr>
+      <td>Friday</td>
+      <td>
+        <table border="1" aria-label="Friday lab batches">
+          <tr>
+            <th scope="col">Batch</th>
+            <th scope="col">System</th>
+          </tr>
+          <tr>
+            <td>A1</td>
+            <td>PC&nbsp;1-20</td>
+          </tr>
+          <tr>
+            <td>A2</td>
+            <td>PC&nbsp;21-40</td>
+          </tr>
+        </table>
+      </td>
+      <td>Dr.&nbsp;Sharma</td>
+      <td>Lab&nbsp;2</td>
+      <td>2-4&nbsp;PM</td>
+    </tr>
+  </table>
+  <p>On a small screen, scroll sideways to see the last column.</p>
+</body>
+</html>

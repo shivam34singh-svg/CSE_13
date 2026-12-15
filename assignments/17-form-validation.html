@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Form Attributes and Input Validation</title>
+</head>
+<body>
+  <form action="submit.php" method="post">
+    <p>
+      <label for="name">Full name:</label><br>
+      <input type="text" id="name" name="name" placeholder="Full name" maxlength="60" required>
+    </p>
+    <p>
+      <label for="email">Email:</label><br>
+      <input type="email" id="email" name="email" placeholder="you@college.edu" required>
+    </p>
+    <p>
+      <label for="mobile">Mobile (10 digits):</label><br>
+      <input type="tel" id="mobile" name="mobile" placeholder="10-digit mobile"
+             inputmode="numeric" pattern="[0-9]{10}" title="Enter exactly 10 digits" required>
+    </p>
+    <p>
+      <label for="password">Password (at least 6 characters):</label><br>
+      <input type="password" id="password" name="password" placeholder="Min 6 characters"
+             minlength="6" autocomplete="new-password" required>
+    </p>
+    <p>
+      <label for="age">Age (17 to 30):</label><br>
+      <input type="number" id="age" name="age" min="17" max="30" required>
+    </p>
+    <button type="submit">Register</button>
+  </form>
+
+  <p><small>Use sample details. The browser checks each field before posting to
+    <code>submit.php</code>. Completing the submission requires that handler on a server.</small></p>
+</body>
+</html>

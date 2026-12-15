@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Accessibility</title>
+</head>
+<body>
+  <a href="#main">Skip to main content</a>
+  <nav aria-label="Main navigation">
+    <a href="#main">Home</a> | <a href="#help">Help</a>
+  </nav>
+
+  <main id="main" tabindex="-1">
+    <h1>Accessible Page</h1>
+    <img src="https://upload.wikimedia.org/wikipedia/commons/5/59/AIL_Campus_Building.jpg"
+         alt="Army Institute of Law campus building in Mohali" width="240">
+    <p>
+      <label for="search">Search courses:</label>
+      <input type="search" id="search" list="courses">
+      <datalist id="courses">
+        <option value="B.Tech CSE"></option>
+        <option value="BCA"></option>
+      </datalist>
+    </p>
+  </main>
+
+  <aside id="help">
+    <button type="button" popovertarget="tip">Search help</button>
+    <div id="tip" popover>
+      <p>Type B to see the courses in the list.</p>
+      <button type="button" popovertarget="tip" popovertargetaction="hide"
+              aria-label="Close search help">X</button>
+    </div>
+  </aside>
+</body>
+</html>
